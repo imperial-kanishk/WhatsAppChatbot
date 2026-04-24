@@ -3,7 +3,7 @@ package com.example.WhatsAppChatbot.Service;
 import org.springframework.stereotype.Component;
 
 @Component
-public class Service {
+public class MessageService {
     public String getReply(String message){
         if (message==null)
             return "Invalid message!";
